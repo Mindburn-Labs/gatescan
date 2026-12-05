@@ -40,6 +40,7 @@ self-contained file, no scripts, opens offline) to the current directory.
 -fail-on LEVEL  exit non-zero at critical (default), high, medium, or none
 -json           print the JSON report to stdout
 -quiet          write the report files without printing
+-accept FILE    JSON file of accepted findings
 ```
 
 `-fail-on` makes gatescan usable as a gate over your gates. It exits 2 on its
